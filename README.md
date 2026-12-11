@@ -1,29 +1,25 @@
-# Fayaz Khan — Personal Documentary Website
+# Pathan Fayaz Khan — Personal Documentary Website
 
-A responsive, cinematic personal website built with plain HTML, CSS and JavaScript. It is ready to publish with GitHub Pages.
+A responsive personal website built with HTML, CSS and JavaScript. This updated package includes the three new photographs supplied for the gallery, plus the existing profile photograph.
 
 ## Files
-- `index.html` — page content
-- `style.css` — design and responsive layout
-- `script.js` — mobile navigation and scroll progress
-- `images/` — add your own photos here (optional)
+- `index.html` — website content and photo gallery
+- `style.css` — responsive design and styling
+- `script.js` — mobile navigation, scroll progress and reveal effects
+- `images/` — all four photographs used by the website
 
-## Personalise before publishing
-1. Open `index.html`.
-2. Replace the sample biography and timeline text with your real details.
-3. Replace `your-email@example.com` with your email address.
-4. Replace the social profile links with your own profile URLs.
-5. Your supplied portrait is saved as `images/fayaz-khan.jpg`. Add more photos to the `images` folder and customise the gallery in `style.css`.
+## Update your existing GitHub repository
+1. Download and extract this ZIP on your computer.
+2. Open your GitHub repository: `FAYAZ-KHAN`.
+3. Choose **Add file → Upload files**.
+4. Open the extracted folder and upload `index.html`, `style.css`, `script.js`, and the complete `images` folder (including all files inside it) to the repository's top level.
+5. If GitHub asks whether to replace existing files, confirm the upload.
+6. Enter a commit message such as `Update portfolio design and photo gallery`, then click **Commit changes**.
+7. Open **Settings → Pages** and confirm: **Deploy from a branch** → branch **main** → folder **/(root)**. Save if needed.
+8. Wait for deployment, then open your GitHub Pages address and refresh.
 
-## Publish using GitHub Pages
-1. Sign in at https://github.com and create a new **public** repository, for example `fayaz-khan`.
-2. Upload `index.html`, `style.css`, `script.js`, and this README. You can also upload the `images` folder.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait a minute or two. Your site will appear at `https://YOUR-USERNAME.github.io/fayaz-khan/`.
+## Professional web address without “github”
+To use a clean address such as `fayazkhan.in` or `fayazkhan.com`, you need to register a domain with a domain registrar, then enter it under **Repository → Settings → Pages → Custom domain** and configure the DNS records requested by GitHub. A custom domain is a separate paid registration; check availability and pricing before buying. Keep **Enforce HTTPS** enabled once it becomes available.
 
-## Notes
-- No framework, build step, or paid hosting is required.
-- The site is mobile-friendly.
-- Do not publish private information such as your home address, phone number, passwords, or identity documents.
+## Before publishing
+Review the personal/education details and social links in `index.html` to make sure they are current and correct.
